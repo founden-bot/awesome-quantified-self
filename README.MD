@@ -139,6 +139,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [AlcDroid](http://alcdroid.flx-apps.com/) - Alcohol consumption tracking and BAC calculation app that offers various statistics regarding your drinking behavior (Android).
 - [Folicle](https://folicle.app/) - Hair-growth tracker with aligned scalp photos, a numeric Hair Score over time, and dermatologist-ready exports; non-diagnostic (iOS, Android).
 - [FixFirst](https://fixfirst.health) - Free tool that analyzes uploaded blood-test PDFs and ranks health priorities using age- and sex-adjusted thresholds; no account required (Web).
+- [Longevity Review](https://longevityfrontier.co/labs) - Free client-side Levine PhenoAge biological-age calculator, ApoB/Lp(a)/HbA1c lab reference readers, and graded human-evidence reviews of aging interventions (Web).
 
 ### Heart
 - [Instant Heart Rate](http://www.azumio.com/s/instantheartrate/index.html) - Fast and accurate mobile heart rate monitor (iOS, Android, Windows).
