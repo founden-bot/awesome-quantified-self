@@ -136,6 +136,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [OpenHabitTracker](https://openhabittracker.net) - Free, open source habit tracker with notes and tasks (Web, Windows, Linux, Android, iOS, macOS).
 
 ### Health
+- [PeptideCompare.co](https://peptidecompare.co/prices/2027) - Open cash-price benchmark and FDA 503A tracker across 455 US prescribing peptide & NAD+ telehealth clinics, plus IGF-1 lab test pricing and CC BY 4.0 open dataset (DOI `10.5281/zenodo.25139094`).
 - [AlcDroid](http://alcdroid.flx-apps.com/) - Alcohol consumption tracking and BAC calculation app that offers various statistics regarding your drinking behavior (Android).
 - [Folicle](https://folicle.app/) - Hair-growth tracker with aligned scalp photos, a numeric Hair Score over time, and dermatologist-ready exports; non-diagnostic (iOS, Android).
 - [FixFirst](https://fixfirst.health) - Free tool that analyzes uploaded blood-test PDFs and ranks health priorities using age- and sex-adjusted thresholds; no account required (Web).
